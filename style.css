@@ -36,7 +36,7 @@ html, body {
 }
 
 body {
-    background-image: url("/front/img/background.png");
+    background-image: url("background.png");
     background-size: cover;        /* makes image cover entire page */
     background-position: center;   /* keeps image centered */
     background-repeat: no-repeat;  /* prevents tiling */
@@ -264,7 +264,7 @@ body {
 }
 
 .hasbg{
-         background-image: url("/front/img/background.png");
+         background-image: url("background.png");
 }
 footer{
          color:#ffffff;
